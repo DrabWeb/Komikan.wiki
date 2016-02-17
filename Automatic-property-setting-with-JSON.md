@@ -1,7 +1,5 @@
 Komikan lets you define properties of a manga with JSON. These properties are used when you import manga.
 
-For any property that is a bool use ``` true ``` or ``` yes ``` for yes and ``` false ``` or ``` no ``` for no
-
 All of these .json files go inside a folder named ``` Komikan ```(Case sensitive) in the manga's folder. You can hide it with the simple ``` chflags hidden /path/to/folder/ ``` if you want.
 
 ---
@@ -19,8 +17,8 @@ For writing a single manga's JSON file, the layout goes as such
 	"writer":"",
 	"tags":[""],
 	"group":"",
-	"favourite":"",
-	"lewd":""
+	"favourite":bool,
+	"lewd":bool
 }
 ```
 ``` title ```: This will be the title of the manga. Set it to ``` auto ``` or leave it blank and it will use the manga file's name
@@ -37,9 +35,9 @@ For writing a single manga's JSON file, the layout goes as such
 
 ``` group ```: The manga's group name
 
-``` favourite ```: Is this manga a favourite?(Bool)
+``` favourite ```: Is this manga a favourite?
 
-``` lewd ```: Is this manga l-lewd...?(Bool)
+``` lewd ```: Is this manga l-lewd...?
 
 ---
 
@@ -54,8 +52,8 @@ An example for ``` Yuru Yuri - v010 c075 ``` would be
 	"writer":"Namori",
 	"tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"],
 	"group":"Finished",
-	"favourite":"yes",
-	"lewd":"no"
+	"favourite":true,
+	"lewd":false
 }
 ```
 
@@ -72,8 +70,8 @@ For writing a series JSON file, the layout goes as such
 	"writer":"",
 	"tags":[""],
 	"group":"",
-	"favourite":"",
-	"lewd":""
+	"favourite":bool,
+	"lewd":bool
 }
 ```
 
@@ -87,9 +85,9 @@ For writing a series JSON file, the layout goes as such
 
 ``` group ```: The group name for the series
 
-``` favourite ```: Is this series a favourite?(Bool)
+``` favourite ```: Is this series a favourite?
 
-``` lewd ```: Is this series l-lewd...?(Bool)
+``` lewd ```: Is this series l-lewd...?
 
 ---
 
@@ -102,7 +100,7 @@ An example for ``` Yuru Yuri ``` would be
 	"writer":"Namori",
 	"tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"],
 	"group":"Finished",
-	"favourite":"false",
-	"lewd":"false"
+	"favourite":false,
+	"lewd":false
 }
 ```
