@@ -2,7 +2,8 @@ Komikan lets you define properties of a manga with JSON. These properties are us
 
 For any property that is a bool use ``` true ``` or ``` yes ``` for yes and ``` false ``` or ``` no ``` for no
 
-All of these .json files go inside a folder named "Komikan"(Case sensitive) in the manga's folder. You can hide it with the simple ``` chflags hidden /path/to/folder/ ``` if you want
+All of these .json files go inside a folder named ``` Komikan ```(Case sensitive) in the manga's folder. You can hide it with the simple ``` chflags hidden /path/to/folder/ ``` if you want.
+
 ---
 
 For a single manga's properties, you create a .json file that is the name of the manga's file(Including extension) with a .json on the end. An example would be if I had ``` Yuru Yuri - v010 c075.cbz ```, I would name the JSON file ``` Yuru Yuri - v010 c075.cbz.json ```. It keeps the extension in the name in case you have multiple manga under the same name with a different extension in the same folder.
@@ -60,7 +61,7 @@ An example for ``` Yuru Yuri - v010 c075 ``` would be
 
 ---
 
-Multiple manga are slightly different. For the .json file you create a file named ``` series.json ``` in the folder with the manga you want to use this JSON file. This file is used when you import multiple manga and will be used for all of them.
+Multiple manga are slightly different. For the .json file you create a file named ``` series.json ``` in the ``` Komikan ``` folder of the manga's folder you want to use this JSON file. This file is used when you import multiple manga and will be used for all of them.
 
 For writing a series JSON file, the layout goes as such
 
