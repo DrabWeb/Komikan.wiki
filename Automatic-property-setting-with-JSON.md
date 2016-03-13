@@ -125,7 +125,6 @@ For writing a migration JSON file(You can select manga and do Komikan/Export Met
     "lewd":bool,
     "current-page":int,
     "page-count":int,
-    "filename":"",
     "saturation":float,
     "brightness":float,
     "contrast":float,
@@ -153,8 +152,6 @@ For writing a migration JSON file(You can select manga and do Komikan/Export Met
 ``` current-page ```: The current page you are at in the manga
 
 ``` page-count ```: The amount of pages in the manga
-
-``` filename ```: The name of the manga file(Unused)
 
 ``` saturation ```: The saturation amount for the reader(Default 1.0)
 
