@@ -150,14 +150,39 @@ For writing a migration JSON file(You can select manga and do Komikan/Export Met
 
 ``` lewd ```: Is this manga l-lewd...?
 
-``` current-page ```: 
+``` current-page ```: The current page you are at in the manga
 
-``` page-count ```: 
+``` page-count ```: The amount of pages in the manga
 
-``` filename ```: 
+``` filename ```: The name of the manga file(Unused)
 
-``` lewd ```: 
+``` saturation ```: The saturation amount for the reader(Default 1.0)
 
-``` lewd ```: 
+``` brightness ```: The brightness amount for the reader(Default 0.0)
 
-``` lewd ```: 
+``` contrast ```: The contrast amount for the reader(Default 1.0)
+
+``` sharpness ```: The sharpness amount for the reader(Default 1.0)
+
+An example for ``` Yuru Yuri ``` would be
+
+```
+{
+    "title":"Yuru Yuri - v009 c068e",
+    "cover-image":"Yuru Yuri - v009 c068e.cbz.png", 
+    "series":"Yuru Yuri",
+    "artist":"Namori",
+    "writer":"Namori",
+    "tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"], 
+    "group":"Finished",
+    "favourite":false,
+    "lewd":false,
+    "current-page":3,
+    "page-count":13,
+    "filename":"Yuru Yuri - v009 c068e.cbz",
+    "saturation":1.0,
+    "brightness":0.0,
+    "contrast":1.0,
+    "sharpness":0.0
+}
+```
