@@ -176,7 +176,6 @@ An example for ``` Yuru Yuri ``` would be
     "lewd":false,
     "current-page":3,
     "page-count":13,
-    "filename":"Yuru Yuri - v009 c068e.cbz",
     "saturation":1.0,
     "brightness":0.0,
     "contrast":1.0,
