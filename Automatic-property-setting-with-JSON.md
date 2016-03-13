@@ -108,7 +108,7 @@ An example for ``` Yuru Yuri ``` would be
 
 ---
 
-In addition to the previous 2, theres is one more type of metadata JSON, Migration JSON. Internally this is usually called ``` internal JSON ```, but externally its called migration. This JSON keeps extra values for internal things like Sharpness/Color adjustments, current page, ETC.
+In addition to the previous 2, theres is one more type of metadata JSON, Migration JSON. Internally this is usually called internal JSON, but externally its called migration. This JSON keeps extra values for internal things like Sharpness/Color adjustments, current page, ETC.
 
 For writing a migration JSON file(You can select manga and do Komikan/Export Metadata for Selected for Migration and it will output the migration JSON), the layout goes as such
 
