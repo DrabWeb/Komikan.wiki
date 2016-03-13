@@ -104,3 +104,60 @@ An example for ``` Yuru Yuri ``` would be
 	"lewd":false
 }
 ```
+
+
+---
+
+In addition to the previous 2, theres is one more type of metadata JSON, Migration JSON. Internally this is usually called ``` internal JSON ```, but externally its called migration. This JSON keeps extra values for internal things like Sharpness/Color adjustments, current page, ETC.
+
+For writing a migration JSON file(You can select manga and do Komikan/Export Metadata for Selected for Migration and it will output the migration JSON), the layout goes as such
+
+```
+{
+    "title":"",
+    "cover-image":"", 
+    "series":"",
+    "artist":"",
+    "writer":"",
+    "tags":[""], 
+    "group":"",
+    "favourite":bool,
+    "lewd":bool,
+    "current-page":int,
+    "page-count":int,
+    "filename":"",
+    "saturation":float,
+    "brightness":float,
+    "contrast":float,
+    "sharpness":float
+}
+```
+``` title ```: This will be the title of the manga. Set it to ``` auto ``` or leave it blank and it will use the manga file's name
+
+``` cover-image ```: The path to an image to use for the cover. The path must be absolute. If you set to to ``` auto ``` or leave it blank it will use the first page in the manga
+
+``` series ```: The series of the manga
+
+``` artist ```: The artist of the manga
+
+``` writer ```: The writer of the manga
+
+``` tags ```: The tags of the manga(Array)
+
+``` group ```: The manga's group name
+
+``` favourite ```: Is this manga a favourite?
+
+``` lewd ```: Is this manga l-lewd...?
+
+``` current-page ```: 
+
+``` page-count ```: 
+
+``` filename ```: 
+
+``` lewd ```: 
+
+``` lewd ```: 
+
+``` lewd ```: 
