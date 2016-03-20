@@ -10,6 +10,8 @@ Komikan also supports exclusion searching. Exclusion searching lets you search f
 
 Some search terms also take bools instead of strings(E.g. favourite). For these ones, you use ``` y ```, ``` t ```, ``` yes ``` or ``` true ``` for yes and ``` n ```, ``` f ```, ``` no ``` or ``` false ``` for no
 
+If you enter a search without any terms, E.g. ``` Yuru Yuri ```, it will count as a title search
+
 ----
 
 ### All Search Terms
