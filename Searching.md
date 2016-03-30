@@ -35,6 +35,7 @@ If you enter a search without any terms, E.g. ``` Yuru Yuri ```, it will count a
 > * lewd
 
 * ``` lewd ``` or ``` l ```: Search for manga whose l-lewd... value matches the given bool(Takes bool)
+* ``` date ``` or ``` d ```: Search for manga whose published date is before a date, after a date or between two dates(Takes date)
 
 ### Examples
 * All manga in the Flying Witch group that aren't read
@@ -52,3 +53,11 @@ If you enter a search without any terms, E.g. ``` Yuru Yuri ```, it will count a
 * All manga that are by written and drawn Yumeno Owari, have the english tag, and dont have the Fubuki tag(Sorry Fubuki)
 
 > * ``` a:"Yumeno Owari" w:"Yumeno Owari" tg:"english, -fubuki" ```
+
+* All manga that were published after 2007 and before 2014 written by Ishizuka Chihiro
+
+> * ``` w:"Ishizuka Chihiro" d:"2007<>2014" ```
+
+* All manga that were published after March 2, 2009 and drawn by Tsukudani Norio
+
+> * ``` a:"Tsukudani Norio" d:">March 2, 2009" ```
