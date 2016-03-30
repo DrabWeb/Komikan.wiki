@@ -1,6 +1,6 @@
 Komikan lets you define properties of a manga with JSON. These properties are used when you import manga.
 
-All of these .json files go inside a folder named ``` Komikan ```(Case sensitive) in the manga's folder. You can hide it with the simple ``` chflags hidden /path/to/folder/ ``` if you want.
+All of these .json files go inside a folder named ``` Komikan ```(Case sensitive) in the manga's folder. You can hide these by using the ``` File/Hide Komikan Folders ``` menu item or to show the ``` File/Show Komikan Folders ``` menu item
 
 ---
 
