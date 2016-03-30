@@ -35,7 +35,10 @@ If you enter a search without any terms, E.g. ``` Yuru Yuri ```, it will count a
 > * lewd
 
 * ``` lewd ``` or ``` l ```: Search for manga whose l-lewd... value matches the given bool(Takes bool)
-* ``` date ``` or ``` d ```: Search for manga whose published date is before a date, after a date or between two dates(Takes date)
+* ``` date ``` or ``` d ```: Search for manga whose published date is before a date, after a date or between two dates(Takes date), formats are:
+* > Before date: ``` <date ```
+* > After date: ``` >date ```
+* > Between two dates: ``` after<>before ```
 
 ### Examples
 * All manga in the Flying Witch group that aren't read
