@@ -18,7 +18,8 @@ For writing a single manga's JSON file, the layout goes as such
 	"tags":[""],
 	"group":"",
 	"favourite":bool,
-	"lewd":bool
+	"lewd":bool,
+	"published":"MMMM dd, YYYY"
 }
 ```
 ``` title ```: This will be the title of the manga. Set it to ``` auto ``` or leave it blank and it will use the manga file's name
@@ -39,6 +40,8 @@ For writing a single manga's JSON file, the layout goes as such
 
 ``` lewd ```: Is this manga l-lewd...?
 
+``` published ```: The publishing date of this manga(Format is ``` MMMM dd, YYYY ```)(Set to ``` unknown ``` to not have a published date)
+
 ---
 
 An example for ``` Yuru Yuri - v010 c075 ``` would be
@@ -53,7 +56,8 @@ An example for ``` Yuru Yuri - v010 c075 ``` would be
 	"tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"],
 	"group":"Finished",
 	"favourite":true,
-	"lewd":false
+	"lewd":false,
+	"published":"June 18, 2008"
 }
 ```
 
@@ -71,7 +75,8 @@ For writing a series JSON file, the layout goes as such
 	"tags":[""],
 	"group":"",
 	"favourite":bool,
-	"lewd":bool
+	"lewd":bool,
+	"published":"MMMM dd, YYYY"
 }
 ```
 
@@ -89,6 +94,8 @@ For writing a series JSON file, the layout goes as such
 
 ``` lewd ```: Is this series l-lewd...?
 
+``` published ```: The publishing date of this manga(Format is ``` MMMM dd, YYYY ```)(Set to ``` unknown ``` to not have a published date)
+
 ---
 
 An example for ``` Yuru Yuri ``` would be
@@ -101,7 +108,8 @@ An example for ``` Yuru Yuri ``` would be
 	"tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"],
 	"group":"Finished",
 	"favourite":false,
-	"lewd":false
+	"lewd":false,
+	"published":"June 18, 2008"
 }
 ```
 
@@ -114,21 +122,22 @@ For writing a migration JSON file(You can select manga and do Komikan/Export Met
 
 ```
 {
-    "title":"",
-    "cover-image":"", 
-    "series":"",
-    "artist":"",
-    "writer":"",
-    "tags":[""], 
-    "group":"",
-    "favourite":bool,
-    "lewd":bool,
-    "current-page":int,
-    "page-count":int,
-    "saturation":float,
-    "brightness":float,
-    "contrast":float,
-    "sharpness":float
+	"title":"",
+	"cover-image":"", 
+	"series":"",
+	"artist":"",
+	"writer":"",
+	"tags":[""], 
+	"group":"",
+	"favourite":bool,
+	"lewd":bool,
+	"published":"MMMM dd, YYYY",
+	"current-page":int,
+	"page-count":int,
+	"saturation":float,
+	"brightness":float,
+	"contrast":float,
+	"sharpness":float
 }
 ```
 ``` title ```: This will be the title of the manga. Set it to ``` auto ``` or leave it blank and it will use the manga file's name
@@ -149,6 +158,8 @@ For writing a migration JSON file(You can select manga and do Komikan/Export Met
 
 ``` lewd ```: Is this manga l-lewd...?
 
+``` published ```: The publishing date of this manga(Format is ``` MMMM dd, YYYY ```)(Set to ``` unknown ``` to not have a published date)
+
 ``` current-page ```: The current page you are at in the manga
 
 ``` page-count ```: The amount of pages in the manga
@@ -165,20 +176,21 @@ An example for ``` Yuru Yuri ``` would be
 
 ```
 {
-    "title":"Yuru Yuri - v009 c068e",
-    "cover-image":"Yuru Yuri - v009 c068e.cbz.png", 
-    "series":"Yuru Yuri",
-    "artist":"Namori",
-    "writer":"Namori",
-    "tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"], 
-    "group":"Finished",
-    "favourite":false,
-    "lewd":false,
-    "current-page":3,
-    "page-count":13,
-    "saturation":1.0,
-    "brightness":0.0,
-    "contrast":1.0,
-    "sharpness":0.0
+	"title":"Yuru Yuri - v009 c068e",
+	"cover-image":"Yuru Yuri - v009 c068e.cbz.png", 
+	"series":"Yuru Yuri",
+	"artist":"Namori",
+	"writer":"Namori",
+	"tags":["Comedy", "School", "Shoujo Ai", "Slice of Life"], 
+	"group":"Finished",
+	"favourite":false,
+	"lewd":false,
+	"published":"MMMM dd, YYYY",
+	"current-page":3,
+	"page-count":13,
+	"saturation":1.0,
+	"brightness":0.0,
+	"contrast":1.0,
+	"sharpness":0.0
 }
 ```
